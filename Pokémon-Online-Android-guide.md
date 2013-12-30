@@ -57,7 +57,7 @@ Click on one of missingno slots to get started on picking your Pokemon.
 
 ![](http://i.imgur.com/X558cYm.png)
 
-Type in the name of the Pokemon you want to use or scroll down for the full list. Afterwards, press [B]OK[/B]
+Type in the name of the Pokemon you want to use or scroll down for the full list. Afterwards, press **OK**
 
 ![](http://i.imgur.com/dZcSBjl.png)
 
