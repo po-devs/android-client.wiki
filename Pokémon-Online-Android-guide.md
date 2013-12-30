@@ -4,11 +4,11 @@ With our current influx of Android users I thought it'd be helpful to make a gui
 ## Getting Started
 Once you launch the Pokemon Online app, you will be greeted by the main menu as seen below.
 
-![](http://i.imgur.com/BKiwisB.png)
+![](http://i.imgur.com/BKiwisBm.png)
 
 To get started on Pokemon Online, simply click "Connect" to join the Beta Server. You will default in Tohjo Falls.
 
-![](http://i.imgur.com/zph2mtM.png)
+![](http://i.imgur.com/zph2mtMl.png)
 
 To get started on battling, simply click the menu on the top right-hand corner and use the **Find Battle Button! **Yes, ![](http://i.imgur.com/gWFmNVY.png?1) that thing!
 
