@@ -1,7 +1,7 @@
 With our current influx of Android users I thought it'd be helpful to make a guide for Android players considering most of the guests that join don't know how to start! I've taken screenshots with the tablet and by just following the simple instructions it should give users an idea on how to get started
 
 
-[B][U][SIZE=3]Getting Started[/SIZE][/U][/B]
+## Getting Started
 Once you launch the Pokemon Online app, you will be greeted by the main menu as seen below.
 
 ![](http://i.imgur.com/BKiwisB.png)
@@ -10,7 +10,7 @@ To get started on Pokemon Online, simply click "Connect" to join the Beta Server
 
 ![](http://i.imgur.com/zph2mtM.png)
 
-To get started on battling, simply click the menu on the top right-hand corner and use the [B][U]Find Battle Button![/U][/B] Yes, ![](http://i.imgur.com/gWFmNVY.png?1) that thing!
+To get started on battling, simply click the menu on the top right-hand corner and use the **Find Battle Button! **Yes, ![](http://i.imgur.com/gWFmNVY.png?1) that thing!
 
 ![](http://i.imgur.com/6YqGlT3.png)
 
@@ -24,7 +24,7 @@ To switch Pokemon while in battle, simply swipe your screen! For move descriptio
 
 To Mega Evolve, send out your Pokemon with the corresponding Mega Stone then use the Menu button to bring out the option to Mega Evolve! 
 
-[B][U][SIZE=3]Channels and Playerlist[/SIZE][/U][/B]
+## Channels and Playerlist
 If you want to join #tournaments or different game channels such as #mafia or #trivia just swipe to the left and it'll make the Channel List appear. Just press the channel you want to join
 
 ![](http://i.imgur.com/qM61acj.png)
@@ -36,7 +36,7 @@ To contant other users simply swipe to the right which will make the player's li
 ![](http://i.imgur.com/x0PnFIa.png)
 
 
-[B][U][SIZE=3]Teambuilder[/SIZE][/U][/B]
+## Teambuilder
 You can get started by building a team with the Teambuilder as seen in the menu. Once you press it, it should send you to this screen.
 
 ![](http://i.imgur.com/EXTCZCE.png)
@@ -47,7 +47,7 @@ Once you've finished, it should look something like
 
 ![](http://i.imgur.com/JPrGdPZ.png)
 
-After you're content with trainer information, [U][B]SWIPE TO THE LEFT[/B][/U] to access the page where you can pick your Pokemon. 
+After you're content with trainer information, **SWIPE TO THE LEFT** to access the page where you can pick your Pokemon. 
 
 It should look something like
 
@@ -61,7 +61,7 @@ Type in the name of the Pokemon you want to use or scroll down for the full list
 
 ![](http://i.imgur.com/dZcSBjl.png)
 
-Now you can allocate EVs, items, abilities, and nature on your Pokemon! You may even use our [URL="http://wiki.pokemon-online.eu/wiki/Main_Page"]Pokemon Online Wiki[/URL] to use sets and analyses made by the community!
+Now you can allocate EVs, items, abilities, and nature on your Pokemon! You may even use our [Pokemon Online Wiki](http://wiki.pokemon-online.eu/wiki/Main_Page) to use sets and analyses made by the community!
 
 To give your Pokemon moves, press one of the four green boxes to make the movelist window appear
 
@@ -80,8 +80,8 @@ Once you're satisfied with your team, save it up by pressing the menu button on 
 ![](http://i.imgur.com/uG4Uj7x.png)
 
 Give your team a name and done! 
-[U]
-You've successfully built your team for the Android.[/U]
 
-[COLOR=#800080]
-I hope this guide helped! For other things I missed just post within the thread and I'll update the guide ASAP :3[/COLOR]
+**You've successfully built your team for the Android.**
+
+
+I hope this guide helped! For other things I missed just post within the thread and I'll update the guide ASAP :3
